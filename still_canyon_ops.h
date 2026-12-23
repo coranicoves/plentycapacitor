@@ -1,5 +1,5 @@
-#ifndef STILL_CANYON_H
-#define STILL_CANYON_H
+#ifndef STILL_CANYON_OPS_H
+#define STILL_CANYON_OPS_H
 
 #include <string>
 #include <vector>
@@ -11,5 +11,7 @@ void cube_value();
 void count_balanced_parentheses();
 void rabin_karp_rolling_hash_search();
 void generate_lucas_number();
+void reflect_point_across_x_axis();
+void find_minimum_jumps_to_end();
 
 #endif

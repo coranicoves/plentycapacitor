@@ -13,6 +13,8 @@ int main() {
     count_balanced_parentheses();
     rabin_karp_rolling_hash_search();
     generate_lucas_number();
+    reflect_point_across_x_axis();
+    find_minimum_jumps_to_end();
     eager_summit();
     calm_spruce();
     silver_thorn();
