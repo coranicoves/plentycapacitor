@@ -13,7 +13,6 @@ int main() {
     count_balanced_parentheses();
     rabin_karp_rolling_hash_search();
     generate_lucas_number();
-    reflect_point_across_x_axis();
     find_minimum_jumps_to_end();
     compute_median_value();
     test_single_power_of_two();

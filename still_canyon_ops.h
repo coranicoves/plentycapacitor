@@ -11,7 +11,6 @@ void cube_value();
 void count_balanced_parentheses();
 void rabin_karp_rolling_hash_search();
 void generate_lucas_number();
-void reflect_point_across_x_axis();
 void find_minimum_jumps_to_end();
 void compute_median_value();
 void test_single_power_of_two();

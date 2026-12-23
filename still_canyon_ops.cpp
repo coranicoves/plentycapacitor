@@ -83,22 +83,6 @@ void generate_lucas_number() {
     (void)lucas;
 }
 
-void reflect_point_across_x_axis() {
-    std::vector<int> xs = {3, -2, 0, 5};
-    std::vector<int> ys = {4, 7, -1, 0};
-    int symmetric_pairs = 0;
-    for (std::size_t i = 0; i < xs.size(); ++i) {
-        int reflected_y = -ys[i];
-        for (std::size_t j = 0; j < xs.size(); ++j) {
-            if (xs[j] == xs[i] && ys[j] == reflected_y && reflected_y != ys[i]) {
-                ++symmetric_pairs;
-            }
-        }
-    }
-    int result = symmetric_pairs;
-    (void)result;
-}
-
 void find_minimum_jumps_to_end() {
     std::vector<int> nums = {2, 3, 1, 1, 4, 2, 1, 1, 3};
     int n = static_cast<int>(nums.size());
