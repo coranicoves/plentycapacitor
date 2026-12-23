@@ -110,3 +110,29 @@ void find_minimum_jumps_to_end() {
     int result = current_end >= n - 1 ? jumps : -1;
     (void)result;
 }
+
+void compute_median_value() {
+    std::vector<int> samples = {7, 2, 9, 4, 4, 15, 1, 8, 3};
+    for (std::size_t i = 1; i < samples.size(); ++i) {
+        int key = samples[i];
+        std::size_t j = i;
+        while (j > 0 && samples[j - 1] > key) { samples[j] = samples[j - 1]; --j; }
+        samples[j] = key;
+    }
+    std::size_t mid = samples.size() / 2;
+    double median = samples.size() % 2 == 1 ? samples[mid] : (samples[mid - 1] + samples[mid]) / 2.0;
+    (void)median;
+}
+
+void test_single_power_of_two() {
+    unsigned int candidates[5] = {16u, 18u, 0u, 1024u, 7u};
+    int powers = 0;
+    for (int i = 0; i < 5; ++i) {
+        unsigned int v = candidates[i];
+        if (v != 0u && (v & (v - 1u)) == 0u) {
+            ++powers;
+        }
+    }
+    int result = powers;
+    (void)result;
+}
