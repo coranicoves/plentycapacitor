@@ -18,6 +18,8 @@ int main() {
     test_single_power_of_two();
     reflect_point_across_x_axis();
     search_insert_position();
+    repeated_substring_kmp_period();
+    find_grid_shortest_path_bfs();
     eager_summit();
     calm_spruce();
     silver_thorn();

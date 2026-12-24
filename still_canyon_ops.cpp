@@ -154,3 +154,39 @@ void search_insert_position() {
     for (int p : positions) pos_sum += p;
     (void)pos_sum;
 }
+
+void repeated_substring_kmp_period() {
+    std::string s = "ababab";
+    std::vector<int> pi(s.size(), 0);
+    for (std::size_t i = 1, j = 0; i < s.size(); ++i) {
+        while (j > 0 && s[i] != s[j]) j = static_cast<std::size_t>(pi[j - 1]);
+        if (s[i] == s[j]) ++j;
+        pi[i] = static_cast<int>(j);
+    }
+    int period = s.empty() ? 0 : static_cast<int>(s.size()) - pi.back();
+    bool repeated = !s.empty() && pi.back() > 0 && static_cast<int>(s.size()) % period == 0;
+    (void)period;
+    (void)repeated;
+}
+
+void find_grid_shortest_path_bfs() {
+    std::vector<std::string> maze = {"S.#..", "..#..", ".##.#", "....#", ".###E"};
+    int rows = 5, cols = 5;
+    std::vector<int> dist(rows * cols, -1), queue;
+    int target = -1;
+    for (int i = 0; i < rows * cols; ++i) {
+        if (maze[i / cols][i % cols] == 'S') { queue.push_back(i); dist[i] = 0; }
+        if (maze[i / cols][i % cols] == 'E') target = i;
+    }
+    for (std::size_t h = 0; h < queue.size(); ++h) {
+        int cur = queue[h], r = cur / cols, c = cur % cols;
+        for (int k = 0; k < 4; ++k) {
+            int nr = r + (k == 0) - (k == 1), nc = c + (k == 2) - (k == 3);
+            if (nr < 0 || nc < 0 || nr >= rows || nc >= cols) continue;
+            int next = nr * cols + nc;
+            if (maze[nr][nc] != '#' && dist[next] < 0) { dist[next] = dist[cur] + 1; queue.push_back(next); }
+        }
+    }
+    int result = target >= 0 ? dist[target] : -1;
+    (void)result;
+}

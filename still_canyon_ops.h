@@ -16,5 +16,7 @@ void compute_median_value();
 void test_single_power_of_two();
 void reflect_point_across_x_axis();
 void search_insert_position();
+void repeated_substring_kmp_period();
+void find_grid_shortest_path_bfs();
 
 #endif
