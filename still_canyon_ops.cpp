@@ -6,16 +6,6 @@ void count_down() {
     (void)acc;
 }
 
-void count_bits() {
-    unsigned int n = 0b10110101u;
-    int bits = 0;
-    while (n != 0) {
-        bits += static_cast<int>(n & 1u);
-        n >>= 1;
-    }
-    (void)bits;
-}
-
 void parity_count() {
     int evens = 0, odds = 0;
     for (int i = 1; i <= 20; ++i) {
@@ -118,22 +108,6 @@ void test_single_power_of_two() {
         }
     }
     int result = powers;
-    (void)result;
-}
-
-void reflect_point_across_x_axis() {
-    std::vector<int> xs = {3, -2, 0, 5};
-    std::vector<int> ys = {4, 7, -1, 0};
-    int symmetric_pairs = 0;
-    for (std::size_t i = 0; i < xs.size(); ++i) {
-        int reflected_y = -ys[i];
-        for (std::size_t j = 0; j < xs.size(); ++j) {
-            if (xs[j] == xs[i] && ys[j] == reflected_y && reflected_y != ys[i]) {
-                ++symmetric_pairs;
-            }
-        }
-    }
-    int result = symmetric_pairs;
     (void)result;
 }
 

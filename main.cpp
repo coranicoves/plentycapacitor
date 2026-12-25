@@ -7,7 +7,6 @@ extern "C" void silver_thorn();
 
 int main() {
     count_down();
-    count_bits();
     parity_count();
     cube_value();
     count_balanced_parentheses();
@@ -16,7 +15,6 @@ int main() {
     find_minimum_jumps_to_end();
     compute_median_value();
     test_single_power_of_two();
-    reflect_point_across_x_axis();
     repeated_substring_kmp_period();
     eager_summit();
     calm_spruce();
