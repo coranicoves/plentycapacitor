@@ -124,37 +124,3 @@ void repeated_substring_kmp_period() {
     (void)period;
     (void)repeated;
 }
-
-void reflect_point_across_x_axis() {
-    std::vector<int> xs = {3, -2, 0, 5};
-    std::vector<int> ys = {4, 7, -1, 0};
-    int symmetric_pairs = 0;
-    for (std::size_t i = 0; i < xs.size(); ++i) {
-        int reflected_y = -ys[i];
-        for (std::size_t j = 0; j < xs.size(); ++j) {
-            if (xs[j] == xs[i] && ys[j] == reflected_y && reflected_y != ys[i]) {
-                ++symmetric_pairs;
-            }
-        }
-    }
-    int result = symmetric_pairs;
-    (void)result;
-}
-
-void search_insert_position() {
-    std::vector<int> nums = {1, 3, 5, 6};
-    int targets[4] = {5, 2, 7, 0};
-    std::vector<int> positions;
-    for (int t : targets) {
-        int lo = 0, hi = static_cast<int>(nums.size());
-        while (lo < hi) {
-            int mid = lo + (hi - lo) / 2;
-            if (nums[static_cast<std::size_t>(mid)] < t) lo = mid + 1;
-            else hi = mid;
-        }
-        positions.push_back(lo);
-    }
-    int pos_sum = 0;
-    for (int p : positions) pos_sum += p;
-    (void)pos_sum;
-}

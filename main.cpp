@@ -16,8 +16,6 @@ int main() {
     compute_median_value();
     test_single_power_of_two();
     repeated_substring_kmp_period();
-    reflect_point_across_x_axis();
-    search_insert_position();
     eager_summit();
     calm_spruce();
     silver_thorn();

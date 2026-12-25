@@ -14,7 +14,5 @@ void find_minimum_jumps_to_end();
 void compute_median_value();
 void test_single_power_of_two();
 void repeated_substring_kmp_period();
-void reflect_point_across_x_axis();
-void search_insert_position();
 
 #endif
